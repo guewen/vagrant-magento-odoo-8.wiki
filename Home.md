@@ -30,3 +30,9 @@ Bootstrapping the box
     vagrant up
 
 The previous commands may take a while to execute
+
+Force run the provision
+-----------------------
+
+    vagrant up --provision 
+
