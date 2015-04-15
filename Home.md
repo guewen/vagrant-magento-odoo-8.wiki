@@ -35,4 +35,8 @@ Force run the provision
 -----------------------
 
     vagrant up --provision 
+    # or if vagrant is running
+    vagrant provision
+    # or if you want to only run one provision
+    vagrant --provision-with name_of_provision
 
